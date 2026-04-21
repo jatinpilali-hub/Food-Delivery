@@ -1,0 +1,75 @@
+.payment-cancel {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  gap: 16px;
+  background: linear-gradient(135deg, #fffbeb 0%, #fafafa 100%);
+  animation: fadeIn 0.4s ease;
+}
+
+.cancel-icon {
+  width: 90px; height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 40px;
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.35);
+  animation: scaleIn 0.4s ease;
+}
+
+.payment-cancel h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a2e;
+}
+
+.payment-cancel p {
+  font-size: 15px;
+  color: #888;
+  max-width: 360px;
+  line-height: 1.6;
+}
+
+.cancel-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.payment-cancel button {
+  padding: 13px 32px;
+  background: linear-gradient(135deg, tomato 0%, #ff6b35 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 14px rgba(255, 99, 71, 0.35);
+}
+
+.payment-cancel button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 99, 71, 0.4);
+}
+
+.payment-cancel button.secondary {
+  background: #f0f0f0;
+  color: #555;
+  box-shadow: none;
+}
+
+.payment-cancel button.secondary:hover {
+  background: #e4e4e4;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}

@@ -1,0 +1,25 @@
+.delivery-table {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.delivery-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 14px 20px;
+  font-size: 14px;
+  color: #555;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.delivery-row:last-child {
+  border-bottom: none;
+}
+
+.delivery-row.header {
+  background: #fff0ed;
+  font-weight: 600;
+  color: tomato;
+}

@@ -1,0 +1,46 @@
+.ss-page { padding: 32px 36px; flex: 1; display: flex; flex-direction: column; gap: 28px; animation: fadeIn 0.3s ease; }
+.ss-loading { display: flex; align-items: center; justify-content: center; min-height: 60vh; color: #aaa; font-size: 15px; }
+.ss-title { font-size: 24px; font-weight: 700; color: #1a1a2e; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; }
+.ss-title::after { content: ''; flex: 1; height: 2px; background: linear-gradient(90deg, #ffd5cc, transparent); border-radius: 2px; }
+
+/* Card */
+.ss-card { background: #fff; border-radius: 16px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); border: 1px solid #f0f0f0; }
+.ss-card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.ss-card-icon { font-size: 20px; }
+.ss-card-header h3 { font-size: 16px; font-weight: 700; color: #1a1a2e; margin: 0; }
+.ss-card-desc { font-size: 13px; color: #888; margin: 0 0 20px; }
+
+/* Form */
+.ss-form { display: flex; flex-direction: column; gap: 16px; }
+.ss-field { display: flex; flex-direction: column; gap: 6px; }
+.ss-field label { font-size: 12px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.05em; }
+.ss-field input, .ss-field textarea {
+  padding: 10px 13px; border: 1.5px solid #e8e8e8; border-radius: 10px;
+  font-size: 14px; font-family: inherit; outline: none; background: #fafafa;
+  transition: border-color 0.2s;
+}
+.ss-field input:focus, .ss-field textarea:focus { border-color: tomato; background: #fff; box-shadow: 0 0 0 3px rgba(255,99,71,0.1); }
+.ss-field textarea { resize: vertical; }
+.ss-img-preview { width: 100%; max-height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 8px; border: 1px solid #f0f0f0; }
+.ss-hint { font-size: 11px; color: #bbb; }
+.ss-save-btn { align-self: flex-start; padding: 10px 24px; background: linear-gradient(135deg, tomato, #ff6b35); color: #fff; border: none; border-radius: 10px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; box-shadow: 0 4px 12px rgba(255,99,71,0.3); transition: opacity 0.2s; }
+.ss-save-btn:hover:not(:disabled) { opacity: 0.9; }
+.ss-save-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Extra categories */
+.ss-cat-form { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; }
+.ss-cat-input { flex: 1; min-width: 160px; padding: 9px 13px; border: 1.5px solid #e8e8e8; border-radius: 10px; font-size: 14px; font-family: inherit; outline: none; background: #fafafa; transition: border-color 0.2s; }
+.ss-cat-input:focus { border-color: tomato; background: #fff; }
+.ss-cat-file { font-size: 13px; }
+.ss-add-btn { padding: 9px 20px; background: tomato; color: #fff; border: none; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; white-space: nowrap; transition: opacity 0.2s; }
+.ss-add-btn:hover:not(:disabled) { opacity: 0.9; }
+.ss-add-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.ss-cat-list { display: flex; flex-direction: column; gap: 10px; }
+.ss-empty { font-size: 13px; color: #bbb; text-align: center; padding: 20px 0; }
+.ss-cat-row { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: #fafafa; border-radius: 10px; border: 1px solid #f0f0f0; }
+.ss-cat-avatar { width: 40px; height: 40px; border-radius: 50%; overflow: hidden; background: linear-gradient(135deg, tomato, #ff6b35); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 16px; font-weight: 700; flex-shrink: 0; }
+.ss-cat-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.ss-cat-name { flex: 1; font-size: 14px; font-weight: 600; color: #1a1a2e; }
+.ss-cat-del { background: none; border: none; cursor: pointer; font-size: 16px; padding: 4px 8px; border-radius: 6px; transition: background 0.2s; }
+.ss-cat-del:hover { background: #fef2f2; }

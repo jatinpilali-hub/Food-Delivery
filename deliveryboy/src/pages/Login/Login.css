@@ -1,0 +1,110 @@
+.db-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff0ed, #ffe8e2, #ffd5cc);
+}
+
+.db-login-card {
+  background: #fff;
+  padding: 44px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: scaleIn 0.3s ease;
+}
+
+.db-login-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.db-login-card h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.db-login-card p {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.db-field {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.db-field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.db-field input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e8e8e8;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  background: #fafafa;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.db-field input:focus {
+  border-color: tomato;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.1);
+}
+
+.db-submit-btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, tomato, #ff6b35);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s, transform 0.15s;
+  box-shadow: 0 4px 14px rgba(255, 99, 71, 0.35);
+}
+
+.db-submit-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.db-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.db-login-link {
+  font-size: 13px;
+  color: #888;
+}
+
+.db-login-link span {
+  color: tomato;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.db-login-link span:hover {
+  text-decoration: underline;
+}

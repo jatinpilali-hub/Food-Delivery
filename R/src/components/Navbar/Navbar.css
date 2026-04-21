@@ -1,0 +1,19 @@
+.r-navbar {
+  position: sticky; top: 0; z-index: 999;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 4%; height: 70px;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f0f0f0;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+}
+.r-navbar-brand { display:flex; align-items:center; gap:12px; }
+.r-brand-logo { font-size:26px; }
+.r-brand-name { display:block; font-size:18px; font-weight:800; color:#1a1a2e; }
+.r-brand-sub { display:block; font-size:11px; color:tomato; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; }
+.r-navbar-right { display:flex; align-items:center; gap:14px; }
+.r-restaurant-name { font-size:14px; font-weight:600; color:#49557e; background:#fff0ed; padding:6px 14px; border-radius:20px; }
+.r-restaurant-name-btn { font-size:14px; font-weight:600; color:#49557e; background:#fff0ed; padding:6px 14px; border-radius:20px; border:1.5px solid #ffd5cc; cursor:pointer; font-family:inherit; transition:all 0.2s; }
+.r-restaurant-name-btn:hover { background:tomato; color:#fff; border-color:tomato; }
+.r-logout-btn { padding:8px 20px; background:linear-gradient(135deg,tomato,#ff6b35); color:#fff; border:none; border-radius:8px; font-size:14px; font-weight:600; cursor:pointer; font-family:inherit; transition:opacity 0.2s, transform 0.15s; box-shadow:0 2px 8px rgba(255,99,71,0.3); }
+.r-logout-btn:hover { opacity:0.9; transform:translateY(-1px); }

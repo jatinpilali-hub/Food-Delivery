@@ -1,0 +1,25 @@
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 20px;
+  background: #fff;
+  color: #555;
+  border: 1.5px solid #e8e8e8;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s, box-shadow 0.2s;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.back-btn:hover {
+  background: #fff0ed;
+  border-color: tomato;
+  color: tomato;
+  transform: translateX(-3px);
+  box-shadow: 0 4px 12px rgba(255, 99, 71, 0.15);
+}

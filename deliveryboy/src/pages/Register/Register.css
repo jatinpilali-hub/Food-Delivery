@@ -1,0 +1,173 @@
+.db-register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff0ed, #fafafa);
+  padding: 40px 20px;
+}
+
+.db-register-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 620px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.09);
+  border: 1px solid #f0f0f0;
+  animation: scaleIn 0.3s ease;
+}
+
+.db-register-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.db-register-header span {
+  font-size: 44px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.db-register-header h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+}
+
+.db-register-header p {
+  color: #888;
+  font-size: 14px;
+}
+
+.db-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.db-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: tomato;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 8px 0 4px;
+  border-bottom: 2px solid #fff0ed;
+  margin-top: 4px;
+}
+
+.db-row {
+  display: flex;
+  gap: 14px;
+}
+
+.db-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.db-field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.db-field input,
+.db-field select {
+  padding: 11px 14px;
+  border: 1.5px solid #e8e8e8;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  background: #fafafa;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.db-field input:focus,
+.db-field select:focus {
+  border-color: tomato;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.1);
+}
+
+.db-hint {
+  font-size: 11px;
+  color: #aaa;
+  margin-top: 2px;
+}
+
+.db-submit-btn {
+  padding: 13px;
+  background: linear-gradient(135deg, tomato, #ff6b35);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 8px;
+  transition: opacity 0.2s, transform 0.15s;
+  box-shadow: 0 4px 14px rgba(255, 99, 71, 0.35);
+}
+
+.db-submit-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.db-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.db-login-link {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+}
+
+.db-login-link span {
+  color: tomato;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.db-success-icon {
+  font-size: 56px;
+  display: block;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.db-register-card h2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.db-register-card p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.db-note {
+  background: #fff0ed;
+  border: 1px solid #ffd5cc;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: tomato;
+}

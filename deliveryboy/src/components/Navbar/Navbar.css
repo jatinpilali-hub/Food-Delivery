@@ -1,0 +1,23 @@
+.db-navbar {
+  position: sticky; top: 0; z-index: 999;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 4%; height: 70px;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f0f0f0;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+}
+.db-brand { display:flex; align-items:center; gap:10px; }
+.db-brand span { font-size:24px; }
+.db-brand-name { display:block; font-size:17px; font-weight:800; color:#1a1a2e; }
+.db-brand-sub { display:block; font-size:11px; color:tomato; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; }
+.db-nav-links { display:flex; gap:4px; }
+.db-link { padding:8px 16px; border-radius:8px; font-size:14px; font-weight:500; color:#555; transition:background 0.2s, color 0.2s; text-decoration:none; }
+.db-link:hover, .db-link.active { background:#fff0ed; color:tomato; font-weight:600; }
+.db-nav-right { display:flex; align-items:center; gap:12px; }
+.db-name-badge { font-size:13px; font-weight:600; color:#49557e; background:#fff0ed; padding:6px 14px; border-radius:20px; }
+.db-profile-btn { font-size:13px; font-weight:600; color:#49557e; background:#fff0ed; padding:6px 14px; border-radius:20px; border:1.5px solid #ffd5cc; text-decoration:none; transition:all 0.2s; cursor:pointer; }
+.db-profile-btn:hover, .db-profile-btn.active { background:tomato; color:#fff; border-color:tomato; }
+.db-logout { padding:8px 20px; background:linear-gradient(135deg,tomato,#ff6b35); color:#fff; border:none; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; font-family:inherit; transition:opacity 0.2s, transform 0.15s; box-shadow:0 2px 8px rgba(255,99,71,0.3); }
+.db-logout:hover { opacity:0.9; transform:translateY(-1px); }
+@media(max-width:700px) { .db-nav-links{display:none;} }

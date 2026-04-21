@@ -1,0 +1,32 @@
+.pj-restaurants { padding:32px 36px; flex:1; }
+.pj-filter-tabs { display:flex; gap:10px; margin-bottom:24px; }
+.pj-tab { padding:9px 20px; border:1.5px solid #e8e8e8; border-radius:50px; font-size:14px; font-weight:500; cursor:pointer; background:#fff; font-family:inherit; transition:all 0.2s; }
+.pj-tab.active { background:linear-gradient(135deg,#635bff,#4f46e5); color:#fff; border-color:transparent; box-shadow:0 3px 10px rgba(99,91,255,0.3); }
+.pj-loading-text, .pj-empty { color:#aaa; font-size:15px; padding:40px 0; text-align:center; }
+.pj-rest-list { display:flex; flex-direction:column; gap:16px; }
+.pj-rest-card { background:#fff; border:1px solid #f0f0f0; border-radius:16px; padding:22px 24px; display:flex; gap:20px; box-shadow:0 2px 8px rgba(0,0,0,0.04); transition:box-shadow 0.2s; }
+.pj-rest-card:hover { box-shadow:0 6px 24px rgba(0,0,0,0.09); }
+.pj-rest-img { width:80px; height:80px; border-radius:12px; overflow:hidden; background:#f5f5f5; display:flex; align-items:center; justify-content:center; font-size:32px; flex-shrink:0; }
+.pj-rest-img img { width:100%; height:100%; object-fit:cover; }
+.pj-rest-info { flex:1; }
+.pj-rest-name { font-size:17px; font-weight:700; color:#1a1a2e; margin-bottom:4px; }
+.pj-rest-owner { font-size:14px; font-weight:600; color:#555; margin-bottom:4px; }
+.pj-rest-detail { font-size:13px; color:#777; margin-bottom:3px; }
+.pj-rest-badges { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+.pj-badge { padding:4px 12px; border-radius:20px; font-size:12px; font-weight:600; border:1px solid #e8e8e8; }
+.pj-badge.paid { background:#f0fdf4; color:#16a34a; }
+.pj-badge.unpaid { background:#fef2f2; color:#dc2626; }
+.pj-reject-reason { font-size:12px; color:#dc2626; margin-top:6px; background:#fef2f2; padding:6px 10px; border-radius:6px; }
+.pj-rest-actions { display:flex; flex-direction:column; gap:10px; justify-content:center; }
+.pj-approve-btn { padding:10px 20px; background:linear-gradient(135deg,#10b981,#059669); color:#fff; border:none; border-radius:10px; font-size:14px; font-weight:600; cursor:pointer; font-family:inherit; transition:opacity 0.2s; white-space:nowrap; }
+.pj-approve-btn:hover { opacity:0.88; }
+.pj-reject-btn { padding:10px 20px; background:linear-gradient(135deg,tomato,#e03a1e); color:#fff; border:none; border-radius:10px; font-size:14px; font-weight:600; cursor:pointer; font-family:inherit; transition:opacity 0.2s; white-space:nowrap; }
+.pj-reject-btn:hover { opacity:0.88; }
+/* Modal */
+.pj-modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; z-index:1000; backdrop-filter:blur(4px); }
+.pj-modal { background:#fff; border-radius:16px; padding:32px; width:100%; max-width:460px; box-shadow:0 16px 48px rgba(0,0,0,0.18); }
+.pj-modal h3 { font-size:18px; font-weight:700; color:#1a1a2e; margin-bottom:12px; }
+.pj-modal p { font-size:14px; color:#666; margin-bottom:12px; }
+.pj-modal textarea { width:100%; padding:11px 14px; border:1.5px solid #e8e8e8; border-radius:10px; font-size:14px; font-family:inherit; outline:none; resize:vertical; background:#fafafa; }
+.pj-modal-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:20px; }
+.pj-cancel-btn { padding:10px 22px; background:#f0f0f0; border:none; border-radius:9px; cursor:pointer; font-size:14px; font-family:inherit; color:#666; }

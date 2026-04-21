@@ -1,0 +1,51 @@
+.r-menu { padding:32px 36px; flex:1; }
+.r-menu-layout { display:grid; grid-template-columns:380px 1fr; gap:28px; }
+.r-add-card { background:#fff; border-radius:16px; padding:28px; box-shadow:0 2px 12px rgba(0,0,0,0.05); border:1px solid #f0f0f0; height:fit-content; }
+.r-add-card h3, .r-product-list h3 { font-size:16px; font-weight:700; color:#1a1a2e; margin-bottom:20px; }
+.r-add-form { display:flex; flex-direction:column; gap:14px; }
+.r-field textarea { padding:11px 14px; border:1.5px solid #e8e8e8; border-radius:10px; font-size:14px; outline:none; font-family:inherit; background:#fafafa; resize:vertical; transition:border-color 0.2s; }
+.r-field textarea:focus { border-color:tomato; background:#fff; }
+.r-product-list { background:#fff; border-radius:16px; padding:28px; box-shadow:0 2px 12px rgba(0,0,0,0.05); border:1px solid #f0f0f0; }
+.r-product-row { display:flex; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid #f5f5f5; }
+.r-product-row:last-child { border-bottom:none; }
+.r-product-row img { width:60px; height:60px; object-fit:cover; border-radius:10px; }
+.r-product-info { flex:1; }
+.r-product-name { font-size:14px; font-weight:600; color:#1a1a2e; }
+.r-product-cat { font-size:12px; color:#aaa; margin-top:2px; }
+.r-product-price { font-size:15px; font-weight:700; color:tomato; margin-top:2px; }
+.r-delete-btn { padding:7px 16px; background:#fff0ed; color:tomato; border:none; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; transition:background 0.2s; }
+.r-delete-btn:hover { background:tomato; color:#fff; }
+@media(max-width:900px) { .r-menu-layout{grid-template-columns:1fr;} }
+
+.r-product-desc { font-size:12px; color:#aaa; margin-top:2px; }
+.r-product-actions { display:flex; flex-direction:column; gap:8px; }
+.r-edit-btn { padding:7px 14px; background:#eff6ff; color:#2563eb; border:none; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; font-family:inherit; transition:background 0.2s; }
+.r-edit-btn:hover { background:#2563eb; color:#fff; }
+.r-empty-menu { text-align:center; padding:48px 0; color:#aaa; }
+.r-empty-menu span { font-size:40px; display:block; margin-bottom:10px; }
+.r-empty-menu p { font-size:14px; }
+/* Modal */
+.r-modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center; z-index:1000; backdrop-filter:blur(4px); }
+.r-modal { background:#fff; border-radius:18px; padding:32px; width:100%; max-width:480px; box-shadow:0 16px 48px rgba(0,0,0,0.18); }
+.r-modal h3 { font-size:18px; font-weight:700; color:#1a1a2e; margin-bottom:20px; }
+.r-modal-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:20px; }
+.r-cancel-btn { padding:10px 22px; background:#f0f0f0; border:none; border-radius:9px; cursor:pointer; font-size:14px; font-family:inherit; color:#666; }
+.r-cancel-btn:hover { background:#e0e0e0; }
+
+/* Veg / Non-Veg dot */
+.r-product-name-row { display: flex; align-items: center; gap: 6px; }
+.r-food-dot { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 3px; flex-shrink: 0; }
+.r-food-dot-veg    { border: 1.5px solid #16a34a; }
+.r-food-dot-veg span    { width: 8px; height: 8px; border-radius: 50%; background: #16a34a; }
+.r-food-dot-nonveg { border: 1.5px solid #dc2626; }
+.r-food-dot-nonveg span { width: 8px; height: 8px; border-radius: 50%; background: #dc2626; }
+.r-food-dot-egg    { border: 1.5px solid #d97706; }
+.r-food-dot-egg span    { width: 8px; height: 8px; border-radius: 50%; background: #d97706; }
+
+/* Food type radio buttons */
+.r-food-type-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.r-food-type-btn { padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; border: 1.5px solid #e8e8e8; background: #fafafa; transition: all 0.18s; user-select: none; }
+.r-food-type-btn:hover { border-color: #aaa; }
+.r-food-type-btn.active-veg    { background: #f0fdf4; border-color: #16a34a; color: #16a34a; }
+.r-food-type-btn.active-nonveg { background: #fef2f2; border-color: #dc2626; color: #dc2626; }
+.r-food-type-btn.active-egg    { background: #fffbeb; border-color: #d97706; color: #d97706; }

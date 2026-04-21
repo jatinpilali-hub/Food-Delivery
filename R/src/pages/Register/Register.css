@@ -1,0 +1,21 @@
+.r-register-page { min-height:100vh; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#fff8f6,#fafafa); padding:40px 20px; }
+.r-register-card { background:#fff; border-radius:20px; padding:40px; width:100%; max-width:640px; box-shadow:0 8px 40px rgba(0,0,0,0.09); border:1px solid #f0f0f0; }
+.r-register-header { text-align:center; margin-bottom:28px; }
+.r-register-icon { font-size:40px; display:block; margin-bottom:10px; }
+.r-register-header h2 { font-size:24px; font-weight:800; color:#1a1a2e; margin-bottom:6px; }
+.r-register-header p { color:#888; font-size:14px; }
+.r-register-form { display:flex; flex-direction:column; gap:16px; }
+.r-form-row { display:flex; gap:16px; }
+.r-field { display:flex; flex-direction:column; gap:6px; flex:1; }
+.r-field label { font-size:12px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.05em; }
+.r-field input, .r-field select { padding:11px 14px; border:1.5px solid #e8e8e8; border-radius:10px; font-size:14px; outline:none; font-family:inherit; background:#fafafa; transition:border-color 0.2s, box-shadow 0.2s; }
+.r-field input:focus, .r-field select:focus { border-color:tomato; background:#fff; box-shadow:0 0 0 3px rgba(255,99,71,0.1); }
+.r-submit-btn { padding:13px; background:linear-gradient(135deg,tomato,#ff6b35); color:#fff; border:none; border-radius:10px; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit; transition:opacity 0.2s, transform 0.15s; box-shadow:0 4px 14px rgba(255,99,71,0.35); margin-top:8px; }
+.r-submit-btn:hover:not(:disabled) { opacity:0.9; transform:translateY(-2px); }
+.r-submit-btn:disabled { opacity:0.65; cursor:not-allowed; }
+.r-login-link { text-align:center; font-size:13px; color:#888; }
+.r-login-link a { color:tomato; font-weight:600; }
+.r-pay-btn { width:100%; padding:14px; background:linear-gradient(135deg,#635bff,#4f46e5); color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:16px; transition:opacity 0.2s; box-shadow:0 4px 14px rgba(99,91,255,0.35); }
+.r-pay-btn:hover:not(:disabled) { opacity:0.9; }
+.r-skip-btn { width:100%; padding:12px; background:#f0f0f0; color:#555; border:none; border-radius:10px; font-size:14px; cursor:pointer; font-family:inherit; margin-top:10px; }
+.r-note { font-size:13px; color:#888; margin-top:8px; }

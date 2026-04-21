@@ -1,0 +1,10 @@
+.r-sidebar { width:220px; min-height:calc(100vh - 70px); background:#fff; border-right:1px solid #f0f0f0; padding:24px 0; display:flex; flex-direction:column; flex-shrink:0; }
+.r-sidebar-options { display:flex; flex-direction:column; gap:4px; padding:0 12px; }
+.r-sidebar-option { display:flex; align-items:center; gap:12px; padding:11px 14px; border-radius:10px; cursor:pointer; color:#555; font-size:14px; font-weight:500; text-decoration:none; transition:background 0.18s, color 0.18s, transform 0.15s; position:relative; }
+.r-sidebar-option::before { content:''; position:absolute; left:0; top:50%; transform:translateY(-50%) scaleY(0); width:3px; height:60%; background:tomato; border-radius:0 3px 3px 0; transition:transform 0.2s; }
+.r-sidebar-option:hover { background:#fff0ed; color:tomato; transform:translateX(3px); }
+.r-sidebar-option:hover::before { transform:translateY(-50%) scaleY(1); }
+.r-sidebar-option.active { background:linear-gradient(135deg,#fff0ed,#ffe8e2); color:tomato; font-weight:700; }
+.r-sidebar-option.active::before { transform:translateY(-50%) scaleY(1); }
+.r-sidebar-icon { font-size:18px; }
+@media(max-width:900px) { .r-sidebar{width:60px;} .r-sidebar-option p{display:none;} .r-sidebar-option{justify-content:center;} }

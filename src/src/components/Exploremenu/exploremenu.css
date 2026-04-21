@@ -1,0 +1,195 @@
+.explore-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.4s ease;
+}
+
+.explore-menu h1 {
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.explore-menu-text {
+  max-width: 55%;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.explore-menu-list {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.explore-menu-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── Marquee / infinite scroll ── */
+.explore-menu-marquee-wrap {
+  overflow: hidden;
+  margin: 20px 0 10px;
+  /* fade edges */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.explore-menu-track {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: max-content;
+  animation: marquee-scroll 22s linear infinite;
+}
+
+.explore-menu-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.explore-menu-list-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.explore-menu-list-item:hover {
+  transform: translateY(-3px);
+}
+
+.explore-menu-list-item img {
+  width: clamp(70px, 7.5vw, 100px);
+  border-radius: 50%;
+  border: 3px solid transparent;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.explore-menu-list-item img.active,
+.explore-menu-list-item .active {
+  border-color: tomato;
+  box-shadow: 0 4px 16px rgba(255, 99, 71, 0.25);
+}
+
+.explore-menu-list-item p {
+  font-size: clamp(13px, 1.4vw, 16px);
+  color: #555;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.explore-menu-list-item:hover p {
+  color: tomato;
+}
+
+.explore-menu hr {
+  margin: 12px 0;
+  height: 2px;
+  background: linear-gradient(90deg, tomato, transparent);
+  border: none;
+  border-radius: 2px;
+  opacity: 0.3;
+}
+
+@media (max-width: 1050px) {
+  .explore-menu-text {
+    max-width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* ── Veg / Non-Veg / Egg filter buttons ── */
+.explore-food-type-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.eft-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  border-radius: 24px;
+  border: 1.5px solid #e8e8e8;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.18s;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.eft-btn:hover { border-color: #aaa; transform: translateY(-1px); }
+
+.eft-btn.eft-active {
+  background: #1a1a2e;
+  color: #fff;
+  border-color: #1a1a2e;
+  box-shadow: 0 4px 12px rgba(26,26,46,0.2);
+}
+
+/* Dot inside button */
+.eft-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1.5px solid;
+  flex-shrink: 0;
+}
+.eft-dot span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* Active state keeps dot visible */
+.eft-btn.eft-active .eft-dot {
+  border-color: rgba(255,255,255,0.6) !important;
+}
+.eft-btn.eft-active .eft-dot span {
+  background: #fff !important;
+}
+
+/* Fallback circle for extra categories without image */
+.explore-cat-fallback {
+  width: clamp(70px, 7.5vw, 100px);
+  height: clamp(70px, 7.5vw, 100px);
+  border-radius: 50%;
+  background: linear-gradient(135deg, tomato, #ff6b35);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 700;
+  border: 3px solid transparent;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.explore-cat-fallback.active {
+  border-color: tomato;
+  box-shadow: 0 4px 16px rgba(255,99,71,0.25);
+}

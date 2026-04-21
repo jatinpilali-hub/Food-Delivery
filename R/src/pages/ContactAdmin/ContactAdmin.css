@@ -1,0 +1,37 @@
+.rca-page { padding:32px 36px; flex:1; animation:fadeIn 0.3s ease; }
+.rca-sub { font-size:14px; color:#888; margin-top:-16px; margin-bottom:28px; }
+
+.rca-layout { display:grid; grid-template-columns:1fr 300px; gap:24px; align-items:flex-start; }
+
+.rca-form-card { background:#fff; border-radius:18px; padding:28px; box-shadow:0 2px 12px rgba(0,0,0,0.05); border:1px solid #f0f0f0; }
+
+.rca-quick-label { font-size:12px; font-weight:700; color:#aaa; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px; }
+.rca-quick-btns { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+.rca-quick-btn { padding:7px 14px; background:#fff0ed; border:1.5px solid #ffd5cc; border-radius:20px; font-size:13px; font-weight:500; cursor:pointer; font-family:inherit; color:tomato; transition:all 0.2s; }
+.rca-quick-btn:hover { background:tomato; color:#fff; border-color:tomato; }
+
+.rca-form { display:flex; flex-direction:column; gap:16px; }
+.rca-char { font-size:11px; color:#bbb; text-align:right; margin-top:-4px; }
+
+.rca-preview { background:#fff8f6; border-radius:12px; padding:14px; border:1px solid #ffd5cc; }
+.rca-preview-label { font-size:11px; font-weight:700; color:tomato; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px; }
+.rca-preview-card { display:flex; gap:10px; align-items:flex-start; }
+.rca-preview-card span { font-size:22px; flex-shrink:0; }
+.rca-preview-title { font-size:14px; font-weight:700; color:#1a1a2e; margin-bottom:3px; }
+.rca-preview-msg { font-size:13px; color:#555; line-height:1.5; }
+
+.rca-success { background:#f0fdf4; border:1.5px solid #d1fae5; border-radius:10px; padding:12px 16px; font-size:14px; color:#059669; font-weight:600; }
+
+/* Info card */
+.rca-info-card { background:#fff; border-radius:18px; padding:24px; box-shadow:0 2px 12px rgba(0,0,0,0.05); border:1px solid #f0f0f0; }
+.rca-info-card h3 { font-size:15px; font-weight:700; color:#1a1a2e; margin-bottom:16px; }
+.rca-info-list { display:flex; flex-direction:column; gap:12px; margin-bottom:18px; }
+.rca-info-item { display:flex; gap:10px; align-items:flex-start; }
+.rca-info-item span { font-size:20px; flex-shrink:0; }
+.rca-info-item p { font-size:13px; font-weight:600; color:#1a1a2e; margin-bottom:2px; }
+.rca-info-item small { font-size:12px; color:#888; }
+.rca-response-note { background:#fff0ed; border-radius:10px; padding:12px 14px; display:flex; gap:10px; align-items:flex-start; border:1px solid #ffd5cc; }
+.rca-response-note span { font-size:18px; flex-shrink:0; }
+.rca-response-note p { font-size:13px; color:#555; line-height:1.5; }
+
+@media(max-width:900px) { .rca-layout{grid-template-columns:1fr;} }

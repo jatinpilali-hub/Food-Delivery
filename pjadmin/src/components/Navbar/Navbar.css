@@ -1,0 +1,15 @@
+.pj-navbar {
+  position: sticky; top: 0; z-index: 999;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 4%; height: 70px;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f0f0f0;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+}
+.pj-brand { display:flex; align-items:center; gap:12px; }
+.pj-logo { font-size:26px; }
+.pj-name { display:block; font-size:18px; font-weight:800; color:#1a1a2e; }
+.pj-sub { display:block; font-size:11px; color:tomato; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; }
+.pj-logout { padding:8px 20px; background:linear-gradient(135deg,tomato,#ff6b35); color:#fff; border:none; border-radius:8px; font-size:14px; font-weight:600; cursor:pointer; font-family:inherit; transition:opacity 0.2s, transform 0.15s; box-shadow:0 2px 8px rgba(255,99,71,0.3); }
+.pj-logout:hover { opacity:0.9; transform:translateY(-1px); }

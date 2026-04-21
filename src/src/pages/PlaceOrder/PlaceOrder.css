@@ -1,0 +1,158 @@
+.place-order {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 48px;
+  margin-top: 80px;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Left — delivery info */
+.place-order-left {
+  flex: 1;
+  max-width: 480px;
+}
+
+.place-order-left .title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 28px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.place-order-left .title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: tomato;
+  border-radius: 2px;
+}
+
+.place-order-left input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e8e8e8;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  background: #fafafa;
+  color: #333;
+  margin-bottom: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.place-order-left input:focus {
+  border-color: tomato;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.1);
+}
+
+.place-order-left input::placeholder {
+  color: #bbb;
+}
+
+.place-order-left .multi-fields {
+  display: flex;
+  gap: 12px;
+}
+
+/* Right — order summary */
+.place-order-right {
+  flex: 1;
+  max-width: 460px;
+}
+
+/* Cart total box */
+.cart-total {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.cart-total h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.cart-total-detalis {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555;
+  padding: 8px 0;
+}
+
+.cart-total hr {
+  border: none;
+  height: 1px;
+  background: #f0f0f0;
+  margin: 4px 0;
+}
+
+/* Stripe button */
+.stripe-pay-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #635bff 0%, #4f46e5 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 20px;
+  font-family: inherit;
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 16px rgba(99, 91, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stripe-pay-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(99, 91, 255, 0.45);
+}
+
+.stripe-pay-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.stripe-pay-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.stripe-note {
+  text-align: center;
+  font-size: 12px;
+  color: #bbb;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+@media (max-width: 900px) {
+  .place-order {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .place-order-left,
+  .place-order-right {
+    max-width: 100%;
+  }
+}
